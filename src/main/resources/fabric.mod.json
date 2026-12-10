@@ -1,0 +1,22 @@
+
+{
+  "schemaVersion": 1,
+  "id": "conejitos",
+  "version": "${version}",
+  "name": "Conejitos Domesticables",
+  "description": "Domestica conejos, duerme con ellos y recibe regeneracion cuando estan cerca.",
+  "authors": ["Tu"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.conejitos.ConejitosMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.11",
+    "minecraft": "1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
